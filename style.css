@@ -1,0 +1,198 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* LOADER */
+
+.loader{
+position:fixed;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.loader h1{
+font-size:50px;
+color:#ff9800;
+animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+0%{opacity:0.3}
+50%{opacity:1}
+100%{opacity:0.3}
+}
+
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:#000;
+position:sticky;
+top:0;
+}
+
+.logo{
+color:#ff9800;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+}
+
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-text{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:10px;
+}
+
+/* 3D TEXT */
+
+.title3d{
+font-size:70px;
+color:#fff;
+text-shadow:
+1px 1px #ff9800,
+2px 2px #ff9800,
+3px 3px #ff9800,
+4px 4px #ff9800;
+}
+
+button{
+margin-top:20px;
+padding:10px 30px;
+border:none;
+background:#ff9800;
+color:white;
+cursor:pointer;
+}
+
+
+/* ABOUT */
+
+.about{
+padding:80px;
+text-align:center;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+
+/* MENU */
+
+.menu{
+padding:80px;
+text-align:center;
+}
+
+.menu-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#222;
+padding:20px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card:hover{
+transform:scale(1.1);
+}
+
+
+/* GALLERY */
+
+.gallery{
+padding:80px;
+text-align:center;
+}
+
+.gallery-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+}
+
+
+/* CONTACT */
+
+.contact{
+padding:80px;
+text-align:center;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+input,textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+margin-top:40px;
+}
